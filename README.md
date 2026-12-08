@@ -1,1 +1,2 @@
-# https-agenticgrandchallenges.github.io-
+# agenticgrandchallenges.github.io
+

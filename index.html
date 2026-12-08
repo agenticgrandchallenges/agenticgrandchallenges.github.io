@@ -437,8 +437,15 @@
     gap:22px;
   }
 
+  .grid2{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+  }
+
   @media (max-width:820px){
-    .grid3{
+    .grid3,
+    .grid2{
       grid-template-columns:1fr;
     }
   }
@@ -1178,18 +1185,13 @@
         <div class="chips">
 
           <span class="chip">
-            <span class="dot" style="background:var(--blue)"></span>
-            Flexible Autonomy
-          </span>
-
-          <span class="chip">
             <span class="dot" style="background:var(--orange)"></span>
             Frugal Agentic AI
           </span>
 
           <span class="chip">
             <span class="dot" style="background:var(--indigo)"></span>
-            Accountability
+            Accountable Human–AI Interaction
           </span>
 
         </div>
@@ -1222,15 +1224,15 @@
         <div class="update-item">
 
           <span class="update-label">
-            PROGRAMME UPDATE
+            JANUARY 2027
           </span>
 
           <h4>
-            Challenge information coming soon
+            Full details published &amp; registration opens
           </h4>
 
           <p>
-            Further details about the three challenges will be published as the programme develops.
+            Rules, data, starter kits and baselines for both challenges will be released.
           </p>
 
         </div>
@@ -1239,15 +1241,15 @@
         <div class="update-item">
 
           <span class="update-label">
-            DEADLINE
+            FEBRUARY 2027
           </span>
 
           <h4>
-            Submission dates
+            Submissions open and close
           </h4>
 
           <p>
-            Challenge deadlines and submission information will be announced soon.
+            Exact deadlines will be published in January.
           </p>
 
         </div>
@@ -1256,15 +1258,15 @@
         <div class="update-item">
 
           <span class="update-label">
-            CHALLENGE UPDATE
+            12 MARCH 2027
           </span>
 
           <h4>
-            Explore the three challenges
+            Results workshop in London
           </h4>
 
           <p>
-            Visit the challenge pages below for more information.
+            Hosted at University College London (UCL), with presentations from leading teams. An official Road to Geneva pre-event ahead of the Geneva AI Summit 2027.
           </p>
 
           <a href="#challenges" class="update-link">
@@ -1299,30 +1301,11 @@
     </h2>
 
     <p class="lead">
-      Existing AI benchmarks say nothing about how well models perform with a human as partner, how to cut their energy use, or how they stay accountable once deployed. We focus on three objectives sought in real-world deployments across Public Services, Businesses, and the Public.
+      AI agents are being deployed faster than we can evaluate them. Existing benchmarks mostly ask whether an agent got the answer right. They say little about what it cost to get there, or whether the reasoning behind the answer can be trusted. We focus on two objectives sought in real-world deployments across Public Services, Businesses, and the Public.
     </p>
 
 
-    <div class="grid3">
-
-
-      <div class="card">
-
-        <div class="bar" style="background:var(--blue)"></div>
-
-        <div class="icon" style="background:var(--blue)">
-          🤝
-        </div>
-
-        <h3>
-          Human flourishing
-        </h3>
-
-        <p>
-          Human–AI partnerships that ensure human flourishing, not just task throughput.
-        </p>
-
-      </div>
+    <div class="grid2">
 
 
       <div class="card">
@@ -1338,7 +1321,7 @@
         </h3>
 
         <p>
-          Reducing the energy demands of AI while maintaining real performance levels.
+          How little can a well-designed agent system spend, in energy or in cost, while still doing the job well?
         </p>
 
       </div>
@@ -1357,7 +1340,7 @@
         </h3>
 
         <p>
-          Accountability in complex human–AI systems where many parties contribute.
+          Trustworthy reasoning: can we trust the reasoning an AI gives for its answers, and tell when it goes wrong?
         </p>
 
       </div>
@@ -1379,7 +1362,7 @@
   <div class="wrap">
 
     <p class="eyebrow">
-      Three international challenges
+      Two international challenges
     </p>
 
     <h2>
@@ -1387,7 +1370,7 @@
     </h2>
 
     <p class="lead">
-      The focus is on real-world challenges, not artificial ones — using datasets and configurations that industry and government find most challenging.
+      An open, international competition that turns these questions into shared, reproducible tests. Two challenges, each with two tracks, run from January to March 2027 and close with a results workshop in London on 12 March 2027.
     </p>
 
 
@@ -1395,38 +1378,8 @@
 
     <a href="challenge_1.html" class="challenge-row">
 
-      <div class="num" style="background:var(--blue)">
-        01
-      </div>
-
-      <div>
-
-        <span
-          class="badge"
-          style="background:rgba(36,84,232,.12);color:var(--blue)"
-        >
-          Flexible Autonomy
-        </span>
-
-        <h3>
-          The Flexible Autonomy Challenge
-        </h3>
-
-        <p>
-          Build an LLM transcription, chat or voice agent that works with one or more humans — and measure task performance alongside human satisfaction and workload.
-        </p>
-
-      </div>
-
-    </a>
-
-
-    <!-- CHALLENGE 2 -->
-
-    <a href="challenge_2.html" class="challenge-row">
-
       <div class="num" style="background:var(--orange)">
-        02
+        01
       </div>
 
       <div>
@@ -1443,7 +1396,7 @@
         </h3>
 
         <p>
-          Build a four-node Raspberry Pi 5 multi-agent system and test whether better coordination retains useful capability while cutting energy — strengthening sovereignty and resilience.
+          How little can a well-designed agent system spend while still doing the job well? Entries that meet a quality bar are ranked on energy used (Track A) or cost per task (Track B).
         </p>
 
       </div>
@@ -1451,12 +1404,12 @@
     </a>
 
 
-    <!-- CHALLENGE 3 -->
+    <!-- CHALLENGE 2 -->
 
-    <a href="challenge_3.html" class="challenge-row">
+    <a href="challenge_2.html" class="challenge-row">
 
       <div class="num" style="background:var(--indigo)">
-        03
+        02
       </div>
 
       <div>
@@ -1465,15 +1418,15 @@
           class="badge"
           style="background:rgba(58,67,128,.14);color:var(--indigo)"
         >
-          Accountability
+          Accountable Human–AI Interaction
         </span>
 
         <h3>
-          The Accountability Challenge
+          The Accountable Human–AI Interaction Challenge
         </h3>
 
         <p>
-          For a complex human–agent system, produce verifiable explanations that let people identify who contributed to an outcome and who is responsible for errors.
+          Can we trust the reasoning an AI gives for its answers, and can we tell when it goes wrong? Teams detect where reasoning fails (Track A) or answer with rationales grounded in evidence (Track B).
         </p>
 
       </div>
@@ -1481,10 +1434,10 @@
     </a>
 
 
-    <!-- FLEXIBLE AUTONOMY WORKFLOW -->
+    <!-- TRACKS OVERVIEW -->
 
     <p class="eyebrow" style="margin-top:48px">
-      Flexible Autonomy — typical workflow
+      Four tracks across two challenges
     </p>
 
 
@@ -1493,16 +1446,16 @@
 
       <div class="step">
 
-        <div class="stepnum">
-          1
+        <div class="stepnum" style="background:var(--orange)">
+          1A
         </div>
 
         <h4>
-          Agent classifies
+          Frugal on the edge
         </h4>
 
         <p>
-          Proposes advance / reject / flag, with confidence and an explanation.
+          Cooperating agents on a rig of five low-power computers, each running a small open model fixed by the organisers. Ranked on the energy the whole rig uses.
         </p>
 
       </div>
@@ -1510,16 +1463,16 @@
 
       <div class="step">
 
-        <div class="stepnum">
-          2
+        <div class="stepnum" style="background:var(--orange)">
+          1B
         </div>
 
         <h4>
-          Evaluator reviews
+          Cost-aware agents
         </h4>
 
         <p>
-          Human or LLM-as-judge — may pass back "investigate X first."
+          Agent systems that complete realistic business workflows (coding, documents and spreadsheets, evidence gathering) using approved commercial models. Ranked on cost per task.
         </p>
 
       </div>
@@ -1527,16 +1480,16 @@
 
       <div class="step">
 
-        <div class="stepnum">
-          3
+        <div class="stepnum" style="background:var(--indigo)">
+          2A
         </div>
 
         <h4>
-          Agent investigates
+          Failure step detection
         </h4>
 
         <p>
-          Gathers more, returns a request for input or a revised conclusion.
+          Evaluators that find the steps where an AI's reasoning breaks down and explain each judgement.
         </p>
 
       </div>
@@ -1544,16 +1497,16 @@
 
       <div class="step">
 
-        <div class="stepnum">
-          4
+        <div class="stepnum" style="background:var(--indigo)">
+          2B
         </div>
 
         <h4>
-          Repeat to agreement
+          Grounded answering
         </h4>
 
         <p>
-          Loops until agreement, or a turn cap is reached.
+          Systems that answer questions with rationales grounded in evidence that genuinely support the answer.
         </p>
 
       </div>
@@ -1566,11 +1519,11 @@
 
       <p style="margin:0;font-size:1.08rem">
 
-        Because
+        Every challenge will release its
         <strong>
-          Challenge 3 consumes what 1 and 2 produce
+          benchmarks, evaluation code and results openly
         </strong>,
-        the programme's three challenges compound rather than merely coexist.
+        so the wider community can build on them.
 
       </p>
 
@@ -1619,15 +1572,15 @@
         </li>
 
         <li>
-          A reusable, regulator-facing picture of when oversight stays meaningful
+          Measures of what agentic AI costs to run, in energy and in money
         </li>
 
         <li>
-          Verifiable explanations of human–AI system performance
+          Methods to detect where AI reasoning goes wrong, and to ground answers in evidence
         </li>
 
         <li>
-          New datasets to evaluate AI
+          Open benchmarks, evaluation code and results for the wider community
         </li>
 
       </ul>
@@ -1838,15 +1791,6 @@
               <input
                 type="checkbox"
                 name="challenges"
-                value="Flexible Autonomy"
-              >
-              Flexible Autonomy
-            </label>
-
-            <label>
-              <input
-                type="checkbox"
-                name="challenges"
                 value="Frugal Agentic AI"
               >
               Frugal Agentic AI
@@ -1856,9 +1800,9 @@
               <input
                 type="checkbox"
                 name="challenges"
-                value="Accountability"
+                value="Accountable Human–AI Interaction"
               >
-              Accountability
+              Accountable Human–AI Interaction
             </label>
 
             <label>
@@ -2055,6 +1999,19 @@
         >
           Register / Express Interest
         </a>
+
+        <div style="margin-top:24px">
+          <img
+            src="assets/express-interest-qr.png"
+            alt="QR code linking to the Express Interest Google Form"
+            width="160"
+            height="160"
+            style="display:block;margin:0 auto;background:#fff;padding:8px;border-radius:8px"
+          >
+          <p style="margin-top:8px;font-size:0.85rem;opacity:0.75">
+            Or scan to open the form
+          </p>
+        </div>
 
       </div>
 
